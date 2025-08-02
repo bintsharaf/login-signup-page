@@ -9,12 +9,22 @@ function showLoginForm() {
     loginSwitch.classList.add("active");
     signupSwitch.classList.remove("active");
 }
-function ShowSignupForm() {
+function showSignupForm() {
     signupForm.classList.add("active");
     loginForm.classList.remove("active");
     signupSwitch.classList.add("active");
     loginSwitch.classList.remove("active");
-    
+}
+function handleLoginSubmit(e) {
+    e.preventDefault();
+    alert("Logged in successfully!");
+}
+function handleSignupSubmit(e) {
+    e.preventDefault();
+    alert("Signed up successfully!");
 }
 //assigning event handler
-login
+loginSwitch.onclick = showLoginForm;
+signupSwitch.onclick = showSignupForm;
+loginForm.onsubmit = handleLoginSubmit;
+signupForm.onsubmit =handleSignupSubmit;
