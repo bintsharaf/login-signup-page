@@ -29,3 +29,25 @@ body {
     background: #007bff;
     color: white;
 }
+
+.active-form {
+    display: flex;
+}
+.form {
+    display: none;
+    flex-direction: column;
+}
+
+input {
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.submitButton {
+    padding: 10px;
+    background: #28a745;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
